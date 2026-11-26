@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 43 - Lista de Tareas</title>
+    <style>
+        body { font-family: sans-serif; padding: 24px; }
+    </style>
+</head>
+<body>
+    <h1>Lista de Tareas</h1>
+    <ul id="lista-tareas"></ul>
+
+    <script>
+        const tareas = [
+            { id: 1, texto: "Estudiar desarrollo web" },
+            { id: 2, texto: "Hacer compras" },
+            { id: 3, texto: "Sacar al perro" }
+        ];
+
+        const ul = document.getElementById("lista-tareas");
+        tareas.forEach((tarea) => {
+            const li = document.createElement("li");
+            li.dataset.id = tarea.id;
+            li.textContent = tarea.texto;
+            ul.appendChild(li);
+        });
+    </script>
+</body>
+</html>
